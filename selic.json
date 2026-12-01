@@ -1,8 +1,8 @@
 {
  "fonte": "Banco Central do Brasil, série SGS 4390 (Selic acumulada no mês, % a.m.)",
  "obtido_via": "Banco Central",
- "atualizado_em": "2026-11-23T14:53:50+00:00",
- "ultimo_mes": "2026-10",
+ "atualizado_em": "2026-12-01T02:29:47+00:00",
+ "ultimo_mes": "2026-11",
  "meses": {
   "2010-01": 0.66,
   "2010-02": 0.59,
@@ -205,6 +205,7 @@
   "2026-07": 1.22,
   "2026-08": 1.09,
   "2026-09": 1.08,
-  "2026-10": 1.07
+  "2026-10": 1.07,
+  "2026-11": 0.97
  }
 }
